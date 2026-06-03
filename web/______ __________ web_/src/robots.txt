@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# CTF flag:
+# TyumenCTF{Yes_1t_1s-w3b}
